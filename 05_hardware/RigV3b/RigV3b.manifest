@@ -1,0 +1,10 @@
+{
+    "autodeskProduct": "Fusion360",
+    "type": "script",
+    "id": "RigV3b_RiceKernel",
+    "author": "Claude",
+    "description": "Complete portable rig v3: short illuminator with sideways bulb + condenser, fixed collector, optics deck, light-tight box with kernel drawer.",
+    "version": "3.0.1",
+    "runOnStartup": false,
+    "supportedOS": "windows|mac"
+}

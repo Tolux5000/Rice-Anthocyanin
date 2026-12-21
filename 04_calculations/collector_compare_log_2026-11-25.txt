@@ -1,0 +1,181 @@
+8 tiled capture detectors
+nphoton: 2e+07
+tstart: 0
+tstep: 1e-08
+tend: 1e-08
+maxdetphoton: 2e+07
+isreflect: 1
+issrcfrom0: 1
+autopilot: 1
+unitinmm: 0.02
+issaveexit: 1
+issave2pt: 0
+issavedet: 1
+###############################################################################
+#                      Monte Carlo eXtreme (MCX) -- CUDA                      #
+#          Copyright (c) 2009-2026 Qianqian Fang <q.fang at neu.edu>          #
+#                https://mcx.space/  &  https://neurojson.io                  #
+#                                                                             #
+# Computational Optics & Translational Imaging (COTI) Lab- https://fanglab.org#
+#   Department of Bioengineering, Northeastern University, Boston, MA, USA    #
+###############################################################################
+#    The MCX Project is funded by the NIH/NIGMS under grant R01-GM114365      #
+###############################################################################
+#  Open-source codes and reusable scientific data are essential for research, #
+# MCX proudly developed human-readable JSON-based data formats for easy reuse.#
+#                                                                             #
+#Please visit our free scientific data sharing portal at https://neurojson.io #
+# and consider sharing your public datasets in standardized JSON/JData format #
+###############################################################################
+$Rev::6b95ae$ v2026 $Date::2026-11-01 13:11:24 -05$ by $Author::Qianqian Fang$
+###############################################################################
+- code name: [Fermi MCX] compiled by nvcc [10.2] for CUDA-arch [350] on [Nov  1 2026]
+- compiled with: RNG [xorshift128+] seed length [4]
+
+GPU=1 (NVIDIA GeForce RTX 3060) threadph=174 extra=44288 np=20000000 nthread=114688 maxgate=1 repetition=1
+initializing streams ...	init complete : 2 ms
+requesting shared memory: 2048 bytes
+launching MCX simulation for time window [0.00e+00ns 1.00e+01ns] ...
+simulation run# 1 ... 
+kernel complete:  	1163 ms
+retrieving fields ... 	detected 12876853 photons, total: 12876853	simulated 20000000 photons (20000000) with 114688 threads (repeat x1)
+MCX simulation speed: 17301.04 photon/ms
+total simulated energy: 20000000.00	absorbed: 7.45631%
+(loss due to initial specular reflection is excluded in the total)
+850nm_0mgg: 12876853 exits captured, total 0.6002 per photon, 27s
+nphoton: 2e+08
+tstart: 0
+tstep: 1e-08
+tend: 1e-08
+maxdetphoton: 2e+07
+isreflect: 1
+issrcfrom0: 1
+autopilot: 1
+unitinmm: 0.02
+issaveexit: 1
+issave2pt: 0
+issavedet: 1
+###############################################################################
+#                      Monte Carlo eXtreme (MCX) -- CUDA                      #
+#          Copyright (c) 2009-2026 Qianqian Fang <q.fang at neu.edu>          #
+#                https://mcx.space/  &  https://neurojson.io                  #
+#                                                                             #
+# Computational Optics & Translational Imaging (COTI) Lab- https://fanglab.org#
+#   Department of Bioengineering, Northeastern University, Boston, MA, USA    #
+###############################################################################
+#    The MCX Project is funded by the NIH/NIGMS under grant R01-GM114365      #
+###############################################################################
+#  Open-source codes and reusable scientific data are essential for research, #
+# MCX proudly developed human-readable JSON-based data formats for easy reuse.#
+#                                                                             #
+#Please visit our free scientific data sharing portal at https://neurojson.io #
+# and consider sharing your public datasets in standardized JSON/JData format #
+###############################################################################
+$Rev::6b95ae$ v2026 $Date::2026-11-01 13:11:24 -05$ by $Author::Qianqian Fang$
+###############################################################################
+- code name: [Fermi MCX] compiled by nvcc [10.2] for CUDA-arch [350] on [Nov  1 2026]
+- compiled with: RNG [xorshift128+] seed length [4]
+
+GPU=1 (NVIDIA GeForce RTX 3060) threadph=1743 extra=98816 np=200000000 nthread=114688 maxgate=1 repetition=1
+initializing streams ...	init complete : 5 ms
+requesting shared memory: 2048 bytes
+launching MCX simulation for time window [0.00e+00ns 1.00e+01ns] ...
+simulation run# 1 ... 
+kernel complete:  	12072 ms
+retrieving fields ... 	WARNING: the detected photon number is more than what your have specified (137168295 > 20000000), please use the -H option to specify a greater number
+simulated 200000000 photons (200000000) with 114688 threads (repeat x1)
+MCX simulation speed: 16680.57 photon/ms
+total simulated energy: 200000000.00	absorbed: 90.68274%
+(loss due to initial specular reflection is excluded in the total)
+660nm_33mgg: 20000000 exits captured, total 0.0101 per photon, 50s
+nphoton: 2e+08
+tstart: 0
+tstep: 1e-08
+tend: 1e-08
+maxdetphoton: 2e+07
+isreflect: 1
+issrcfrom0: 1
+autopilot: 1
+unitinmm: 0.02
+issaveexit: 1
+issave2pt: 0
+issavedet: 1
+###############################################################################
+#                      Monte Carlo eXtreme (MCX) -- CUDA                      #
+#          Copyright (c) 2009-2026 Qianqian Fang <q.fang at neu.edu>          #
+#                https://mcx.space/  &  https://neurojson.io                  #
+#                                                                             #
+# Computational Optics & Translational Imaging (COTI) Lab- https://fanglab.org#
+#   Department of Bioengineering, Northeastern University, Boston, MA, USA    #
+###############################################################################
+#    The MCX Project is funded by the NIH/NIGMS under grant R01-GM114365      #
+###############################################################################
+#  Open-source codes and reusable scientific data are essential for research, #
+# MCX proudly developed human-readable JSON-based data formats for easy reuse.#
+#                                                                             #
+#Please visit our free scientific data sharing portal at https://neurojson.io #
+# and consider sharing your public datasets in standardized JSON/JData format #
+###############################################################################
+$Rev::6b95ae$ v2026 $Date::2026-11-01 13:11:24 -05$ by $Author::Qianqian Fang$
+###############################################################################
+- code name: [Fermi MCX] compiled by nvcc [10.2] for CUDA-arch [350] on [Nov  1 2026]
+- compiled with: RNG [xorshift128+] seed length [4]
+
+GPU=1 (NVIDIA GeForce RTX 3060) threadph=1743 extra=98816 np=200000000 nthread=114688 maxgate=1 repetition=1
+initializing streams ...	init complete : 3 ms
+requesting shared memory: 2048 bytes
+launching MCX simulation for time window [0.00e+00ns 1.00e+01ns] ...
+simulation run# 1 ... 
+kernel complete:  	12817 ms
+retrieving fields ... 	WARNING: the detected photon number is more than what your have specified (144121525 > 20000000), please use the -H option to specify a greater number
+simulated 200000000 photons (200000000) with 114688 threads (repeat x1)
+MCX simulation speed: 15703.52 photon/ms
+total simulated energy: 200000000.00	absorbed: 99.99110%
+(loss due to initial specular reflection is excluded in the total)
+530nm_33mgg: 20000000 exits captured, total 0.0000 per photon, 51s
+nphoton: 2e+07
+tstart: 0
+tstep: 1e-08
+tend: 1e-08
+maxdetphoton: 2e+07
+isreflect: 1
+issrcfrom0: 1
+autopilot: 1
+unitinmm: 0.02
+issaveexit: 1
+issave2pt: 0
+issavedet: 1
+###############################################################################
+#                      Monte Carlo eXtreme (MCX) -- CUDA                      #
+#          Copyright (c) 2009-2026 Qianqian Fang <q.fang at neu.edu>          #
+#                https://mcx.space/  &  https://neurojson.io                  #
+#                                                                             #
+# Computational Optics & Translational Imaging (COTI) Lab- https://fanglab.org#
+#   Department of Bioengineering, Northeastern University, Boston, MA, USA    #
+###############################################################################
+#    The MCX Project is funded by the NIH/NIGMS under grant R01-GM114365      #
+###############################################################################
+#  Open-source codes and reusable scientific data are essential for research, #
+# MCX proudly developed human-readable JSON-based data formats for easy reuse.#
+#                                                                             #
+#Please visit our free scientific data sharing portal at https://neurojson.io #
+# and consider sharing your public datasets in standardized JSON/JData format #
+###############################################################################
+$Rev::6b95ae$ v2026 $Date::2026-11-01 13:11:24 -05$ by $Author::Qianqian Fang$
+###############################################################################
+- code name: [Fermi MCX] compiled by nvcc [10.2] for CUDA-arch [350] on [Nov  1 2026]
+- compiled with: RNG [xorshift128+] seed length [4]
+
+GPU=1 (NVIDIA GeForce RTX 3060) threadph=174 extra=44288 np=20000000 nthread=114688 maxgate=1 repetition=1
+initializing streams ...	init complete : 4 ms
+requesting shared memory: 2048 bytes
+launching MCX simulation for time window [0.00e+00ns 1.00e+01ns] ...
+simulation run# 1 ... 
+kernel complete:  	1396 ms
+retrieving fields ... 	detected 14413111 photons, total: 14413111	simulated 20000000 photons (20000000) with 114688 threads (repeat x1)
+MCX simulation speed: 15552.10 photon/ms
+total simulated energy: 20000000.00	absorbed: 99.86764%
+(loss due to initial specular reflection is excluded in the total)
+530nm_3mgg: 14413111 exits captured, total 0.0013 per photon, 30s
+saved C:\Users\Tolux\Desktop\Rice_Kernel_Spectroscopy_Project\04_calculations\collector_geometry_compare_2026-11-25.csv (157s total)
+saved C:\Users\Tolux\Desktop\Rice_Kernel_Spectroscopy_Project\04_calculations\collector_geometry_compare_2026-11-25.png

@@ -1,0 +1,15 @@
+pinhole 0.2 mm: 0.47 mW (450-1000 nm) on a 0.38 mm spot
+  anth 0 mg/g, 650 nm: rho0.25: 6.2e-06 W/cm2/nm/sr (x1,235 NEdL) | rho0.5: 3.2e-06 W/cm2/nm/sr (x638 NEdL) | rho1: 1.1e-06 W/cm2/nm/sr (x225 NEdL) | rho2: 2.7e-07 W/cm2/nm/sr (x54 NEdL)
+  anth 0 mg/g, 700 nm: rho0.25: 6.8e-06 W/cm2/nm/sr (x1,364 NEdL) | rho0.5: 3.6e-06 W/cm2/nm/sr (x726 NEdL) | rho1: 1.3e-06 W/cm2/nm/sr (x268 NEdL) | rho2: 3.7e-07 W/cm2/nm/sr (x73 NEdL)
+  anth 33 mg/g, 650 nm: rho0.25: 1.0e-06 W/cm2/nm/sr (x202 NEdL) | rho0.5: 3.3e-07 W/cm2/nm/sr (x66 NEdL) | rho1: 8.5e-08 W/cm2/nm/sr (x17 NEdL) | rho2: 1.2e-08 W/cm2/nm/sr (x2 NEdL)
+  anth 33 mg/g, 700 nm: rho0.25: 2.5e-06 W/cm2/nm/sr (x501 NEdL) | rho0.5: 1.0e-06 W/cm2/nm/sr (x209 NEdL) | rho1: 3.0e-07 W/cm2/nm/sr (x60 NEdL) | rho2: 5.3e-08 W/cm2/nm/sr (x11 NEdL)
+pinhole 0.3 mm: 1.05 mW (450-1000 nm) on a 0.57 mm spot
+  anth 0 mg/g, 650 nm: rho0.25: 1.4e-05 W/cm2/nm/sr (x2,778 NEdL) | rho0.5: 7.2e-06 W/cm2/nm/sr (x1,435 NEdL) | rho1: 2.5e-06 W/cm2/nm/sr (x507 NEdL) | rho2: 6.0e-07 W/cm2/nm/sr (x121 NEdL)
+  anth 0 mg/g, 700 nm: rho0.25: 1.5e-05 W/cm2/nm/sr (x3,069 NEdL) | rho0.5: 8.2e-06 W/cm2/nm/sr (x1,634 NEdL) | rho1: 3.0e-06 W/cm2/nm/sr (x603 NEdL) | rho2: 8.2e-07 W/cm2/nm/sr (x164 NEdL)
+  anth 33 mg/g, 650 nm: rho0.25: 2.3e-06 W/cm2/nm/sr (x455 NEdL) | rho0.5: 7.4e-07 W/cm2/nm/sr (x148 NEdL) | rho1: 1.9e-07 W/cm2/nm/sr (x38 NEdL) | rho2: 2.7e-08 W/cm2/nm/sr (x5 NEdL)
+  anth 33 mg/g, 700 nm: rho0.25: 5.6e-06 W/cm2/nm/sr (x1,127 NEdL) | rho0.5: 2.4e-06 W/cm2/nm/sr (x471 NEdL) | rho1: 6.8e-07 W/cm2/nm/sr (x135 NEdL) | rho2: 1.2e-07 W/cm2/nm/sr (x24 NEdL)
+pinhole 0.4 mm: 1.86 mW (450-1000 nm) on a 0.76 mm spot
+  anth 0 mg/g, 650 nm: rho0.25: 2.5e-05 W/cm2/nm/sr (x4,939 NEdL) | rho0.5: 1.3e-05 W/cm2/nm/sr (x2,551 NEdL) | rho1: 4.5e-06 W/cm2/nm/sr (x901 NEdL) | rho2: 1.1e-06 W/cm2/nm/sr (x215 NEdL)
+  anth 0 mg/g, 700 nm: rho0.25: 2.7e-05 W/cm2/nm/sr (x5,455 NEdL) | rho0.5: 1.5e-05 W/cm2/nm/sr (x2,905 NEdL) | rho1: 5.4e-06 W/cm2/nm/sr (x1,072 NEdL) | rho2: 1.5e-06 W/cm2/nm/sr (x292 NEdL)
+  anth 33 mg/g, 650 nm: rho0.25: 4.0e-06 W/cm2/nm/sr (x810 NEdL) | rho0.5: 1.3e-06 W/cm2/nm/sr (x262 NEdL) | rho1: 3.4e-07 W/cm2/nm/sr (x68 NEdL) | rho2: 4.9e-08 W/cm2/nm/sr (x10 NEdL)
+  anth 33 mg/g, 700 nm: rho0.25: 1.0e-05 W/cm2/nm/sr (x2,003 NEdL) | rho0.5: 4.2e-06 W/cm2/nm/sr (x838 NEdL) | rho1: 1.2e-06 W/cm2/nm/sr (x241 NEdL) | rho2: 2.1e-07 W/cm2/nm/sr (x42 NEdL)

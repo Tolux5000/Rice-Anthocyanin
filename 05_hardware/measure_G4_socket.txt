@@ -1,0 +1,43 @@
+Measurement of active design: G4 socket
+
+== Parameters (user + model) ==
+  d1           = 7.5 mm               -> 7.5000 mm
+  d5           = 13.4 mm              -> 13.4000 mm
+  d6           = 0.0 deg              -> 0.0000 deg
+  d7           = 8.5 mm               -> 8.5000 mm
+  d8           = 2.4 mm               -> 2.4000 mm
+  d9           = 0.0 deg              -> 0.0000 deg
+  d11          = 2.35 mm              -> 2.3500 mm
+  d12          = 2.35 mm              -> 2.3500 mm
+  d13          = 0.5 mm               -> 0.5000 mm
+  d14          = 0.5 mm               -> 0.5000 mm
+  d15          = -8.00 mm             -> -8.0000 mm
+  d16          = 0.0 deg              -> 0.0000 deg
+
+== Body "Body1" in component "G4 socket" ==
+  bbox X -4.250..4.250  Y -4.250..4.250  Z 0.000..15.800 mm
+  size 8.500 x 8.500 x 15.800 mm, volume 657.30 mm3
+  CYL INNER (hole) D=0.500 mm  axis (0.00,0.00,-1.00) through (-2.350,0.000,15.800)  face bbox X -2.600..-2.100 Y -0.250..0.250 Z 7.800..15.800
+  CYL INNER (hole) D=0.500 mm  axis (0.00,0.00,-1.00) through (2.350,0.000,15.800)  face bbox X 2.100..2.600 Y -0.250..0.250 Z 7.800..15.800
+  CYL OUTER (boss) D=8.500 mm  axis (0.00,0.00,1.00) through (0.000,0.000,13.400)  face bbox X -4.250..4.250 Y -4.250..4.250 Z 13.400..15.800
+  CYL OUTER (boss) D=7.500 mm  axis (0.00,0.00,1.00) through (0.000,0.000,0.000)  face bbox X 2.315..3.750 Y -2.950..2.950 Z 0.000..13.400
+  CYL OUTER (boss) D=7.500 mm  axis (0.00,0.00,1.00) through (0.000,0.000,0.000)  face bbox X -3.750..-2.315 Y -2.950..2.950 Z 0.000..13.400
+  PLANE normal (0.00,0.00,1.00) area 0.20 mm2  face bbox X -2.600..-2.100 Y -0.250..0.250 Z 7.800..7.800
+  PLANE normal (0.00,0.00,1.00) area 0.20 mm2  face bbox X 2.100..2.600 Y -0.250..0.250 Z 7.800..7.800
+  PLANE normal (0.00,0.00,1.00) area 17.62 mm2  face bbox X -4.250..4.250 Y -4.250..4.250 Z 13.400..13.400
+  PLANE normal (0.00,0.00,1.00) area 56.35 mm2  face bbox X -4.250..4.250 Y -4.250..4.250 Z 15.800..15.800
+  PLANE normal (0.00,1.00,0.00) area 62.05 mm2  face bbox X -2.315..2.315 Y 2.950..2.950 Z 0.000..13.400
+  PLANE normal (0.00,-1.00,0.00) area 62.05 mm2  face bbox X -2.315..2.315 Y -2.950..-2.950 Z 0.000..13.400
+  PLANE normal (0.00,0.00,1.00) area 39.12 mm2  face bbox X -3.750..3.750 Y -2.950..2.950 Z 0.000..0.000
+  other faces: 0
+
+== Sketch dimensions ==
+  Sketch "Sketch1" (component G4 socket):
+    d1 : 7.5 mm
+  Sketch "Sketch2" (component G4 socket):
+    d7 : 8.5 mm
+  Sketch "Sketch3" (component G4 socket):
+    d11 : 2.35 mm
+    d12 : 2.35 mm
+    d13 : 0.5 mm
+    d14 : 0.5 mm

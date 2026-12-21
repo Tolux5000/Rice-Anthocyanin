@@ -1,0 +1,10 @@
+{
+    "autodeskProduct": "Fusion360",
+    "type": "script",
+    "id": "IllumReview1207",
+    "author": "Claude",
+    "description": "Illuminator v3 review: whole + half-section.",
+    "version": "3.0.0",
+    "runOnStartup": false,
+    "supportedOS": "windows|mac"
+}

@@ -1,0 +1,17 @@
+Illumination module v2 audit 2026-12-02. Fusion frame: Y up, spot at origin, axis 30 deg from vertical.
+Mount plate underside height above kernel top: 141.4 mm; top: 146.4 mm
+Mount plate centre horizontal offset from spot: 75.0 mm (Fusion +X)
+print | CASE_OpticsBody (ASA/PETG black) | x 5.3..64.7 | y 13.2..95.1 | z -17.0..17.0 | vol 16268 mm3
+print | CASE_PinholeCap (ASA/PETG or Al) | x 27.0..43.6 | y 53.8..68.5 | z -7.0..7.0 | vol 1109 mm3
+print | CASE_LampChamber+Mount (PC/ASA + Al-foil liner) | x 35.3..100.0 | y 78.1..146.4 | z -22.0..22.0 | vol 36421 mm3
+print | CASE_SocketClamp (PC/ASA) | x 58.7..78.3 | y 110.7..126.6 | z -9.0..9.0 | vol 1709 mm3
+ref   | REF_FocusLens K9 D6 f19 | x 6.2..12.3 | y 13.7..18.2 | z -3.0..3.0 | vol 58 mm3
+ref   | REF_Collimator BHGC03-102 | x 18.9..38.7 | y 37.5..63.9 | z -8.7..8.7 | vol 2525 mm3
+ref   | REF_PinholeDisc D8 (0.2 hole) | x 32.5..39.5 | y 60.4..64.4 | z -4.0..4.0 | vol 3 mm3
+ref   | REF_Condenser D12.5 H3.6 F10 | x 41.2..52.8 | y 77.6..85.2 | z -6.2..6.2 | vol 299 mm3
+ref   | REF_Bulb G4 12V10W (filament ~X112) | x 48.5..67.3 | y 88.1..116.2 | z -4.0..4.0 | vol 1070 mm3
+ref   | REF_G4 socket | x 58.2..75.3 | y 106.4..124.9 | z -5.5..5.5 | vol 1425 mm3
+ref   | REF_Fan 30x30x10 | x 26.6..50.3 | y 95.1..126.1 | z -15.0..15.0 | vol 9000 mm3
+ref   | REF_Beam to spot | x -0.2..11.1 | y -0.1..16.5 | z -2.7..2.7 | vol 144 mm3
+ref   | REF_Condenser cone to pinhole | x 35.9..51.7 | y 62.3..83.5 | z -6.0..6.0 | vol 805 mm3
+ref   | REF_Kernel top plane (Y=0) | x -3.5..3.5 | y -0.5..0.0 | z -3.5..3.5 | vol 19 mm3

@@ -1,0 +1,10 @@
+{
+    "autodeskProduct": "Fusion360",
+    "type": "script",
+    "id": "RigAudit_RiceKernel",
+    "author": "Kimi Work",
+    "description": "Dumps body names and bounding boxes to a text file.",
+    "version": "1.0.0",
+    "runOnStartup": false,
+    "supportedOS": "windows|mac"
+}

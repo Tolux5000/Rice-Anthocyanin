@@ -1,0 +1,36 @@
+Illuminator v4.2 bench audit 2026-12-07 (local: axis X, spot X=0; ASSEMBLED Y=0, SECTION Y-80, EXPLODED Y+90)
+Stations: nose tip 17.0, lens flat 17.5, hub 25.5-47.5, collimator 27.5-53.4 (collar screw 43.5), pinhole 53.4, condenser centre 74.5, filament 93.5, chamber 81.7-107.5
+
+P1_OpticsHead (nose + collimator hub) | x 17.0..64.0 | y -12.0..12.0 | z -12.0..12.0 | vol 8179 mm3
+P9_CondenserTube (spigot into P1, flange to P3) | x 60.0..81.7 | y -15.0..15.0 | z -15.0..15.0 | vol 7804 mm3
+P2_PinholeCapBody (slides on SMA end) | x 47.7..54.4 | y -7.0..7.0 | z -7.0..7.0 | vol 755 mm3
+P10_PinholeRetainer (2 x M2x5) | x 53.4..55.9 | y -7.0..7.0 | z -7.0..7.0 | vol 250 mm3
+R_Screw M2x5 retainer | x 50.9..57.2 | y -1.9..1.9 | z 3.6..7.4 | vol 24 mm3
+R_Screw M2x5 retainer (1) | x 50.9..57.2 | y -1.9..1.9 | z -7.4..-3.6 | vol 24 mm3
+P3_LampChamber (open end, vents + light traps) | x 76.5..107.5 | y -15.0..20.0 | z -18.0..36.0 | vol 17177 mm3
+P4_EndPlate (carries socket clamp, removable) | x 81.7..107.5 | y -15.0..15.0 | z 36.0..39.0 | vol 1892 mm3
+P5_SocketClamp (3-axis adjust) | x 85.0..102.0 | y -7.5..7.5 | z 21.0..29.0 | vol 1537 mm3
+P7_BenchStand (cradles + air gap under inlet vents) | x 20.0..110.0 | y -24.0..-6.0 | z -20.0..20.0 | vol 21480 mm3
+R_Lens K9 D6 f19 | x 17.5..19.8 | y -3.0..3.0 | z -3.0..3.0 | vol 58 mm3
+R_Collimator BHGC03-102 (dims estimated) | x 27.5..53.4 | y -7.5..7.5 | z -8.7..8.7 | vol 2597 mm3
+R_PinholeDisc D8 0.2 | x 53.4..53.4 | y -4.0..4.0 | z -4.0..4.0 | vol 3 mm3
+R_Condenser D12.5 H3.6 F10 (flat side to bulb) | x 72.9..76.3 | y -6.2..6.2 | z -6.2..6.2 | vol 299 mm3
+R_Bulb G4 12V10W (sideways) | x 89.5..97.5 | y -4.0..4.0 | z -9.0..21.0 | vol 1114 mm3
+R_Socket G4 ceramic D8x15 (listing) | x 89.5..97.5 | y -4.0..4.0 | z 13.0..28.0 | vol 744 mm3
+R_Screw M3x8 flange->chamber | x 75.7..86.7 | y 9.3..14.8 | z 9.3..14.8 | vol 107 mm3
+R_Screw M3x8 flange->chamber (1) | x 75.7..86.7 | y 9.3..14.8 | z -14.8..-9.3 | vol 107 mm3
+R_Screw M3x8 flange->chamber (2) | x 75.7..86.7 | y -14.8..-9.3 | z 9.3..14.8 | vol 107 mm3
+R_Screw M3x8 flange->chamber (3) | x 75.7..86.7 | y -14.8..-9.3 | z -14.8..-9.3 | vol 107 mm3
+R_Screw M3x6 joint P9->P1 | x 59.2..64.8 | y -2.8..2.8 | z 6.0..15.0 | vol 98 mm3
+R_Screw M3x6 joint P9->P1 (1) | x 59.2..64.8 | y -2.8..2.8 | z -15.0..-6.0 | vol 98 mm3
+R_Screw M3x8 endplate->column | x 82.9..88.5 | y 8.2..13.8 | z 31.0..42.0 | vol 107 mm3
+R_Screw M3x8 endplate->column (1) | x 82.9..88.5 | y -13.8..-8.2 | z 31.0..42.0 | vol 107 mm3
+R_Screw M3x8 endplate->column (2) | x 98.8..104.2 | y 8.2..13.8 | z 31.0..42.0 | vol 107 mm3
+R_Screw M3x8 endplate->column (3) | x 98.8..104.2 | y -13.8..-8.2 | z 31.0..42.0 | vol 107 mm3
+R_Screw M3x14 endplate->clamp (+spring) | x 84.7..90.2 | y 2.2..7.8 | z 25.0..42.0 | vol 135 mm3
+R_Screw M3x14 endplate->clamp (+spring) (1) | x 96.8..102.3 | y -7.8..-2.2 | z 25.0..42.0 | vol 135 mm3
+R_Beam to spot | x 0.3..17.4 | y -2.7..2.7 | z -2.7..2.7 | vol 141 mm3
+R_Card / kernel plane at spot (X=0) | x -1.5..0.0 | y -4.0..4.0 | z -4.0..4.0 | vol 96 mm3
+
+INTERFERENCE in the assembled copy (> 0.5 mm3):
+  none

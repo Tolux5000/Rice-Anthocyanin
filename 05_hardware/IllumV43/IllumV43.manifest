@@ -1,0 +1,10 @@
+{
+    "autodeskProduct": "Fusion360",
+    "type": "script",
+    "id": "IllumV43",
+    "author": "Claude",
+    "description": "Illuminator v4 bench-ready: assembled, half-section, exploded, colour-coded.",
+    "version": "4.3.0",
+    "runOnStartup": false,
+    "supportedOS": "windows|mac"
+}

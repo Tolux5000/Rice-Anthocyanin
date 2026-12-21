@@ -1,0 +1,10 @@
+{
+    "autodeskProduct": "Fusion360",
+    "type": "script",
+    "id": "IllumModuleV2_RiceKernel",
+    "author": "Claude",
+    "description": "Illumination module v2: condenser optics, hanging 30-deg mount from top-cover carriage.",
+    "version": "2.0.0",
+    "runOnStartup": false,
+    "supportedOS": "windows|mac"
+}

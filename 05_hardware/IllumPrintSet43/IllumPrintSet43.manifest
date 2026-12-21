@@ -1,0 +1,10 @@
+{
+    "autodeskProduct": "Fusion360",
+    "type": "script",
+    "id": "IllumPrintSet43",
+    "author": "Claude",
+    "description": "Print set only (P1 P2 P3 P4 P5 P6 P9 P10).",
+    "version": "4.3.0",
+    "runOnStartup": false,
+    "supportedOS": "windows|mac"
+}

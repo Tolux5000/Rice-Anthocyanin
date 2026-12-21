@@ -1,0 +1,10 @@
+{
+    "autodeskProduct": "Fusion360",
+    "type": "script",
+    "id": "IllumModule_RiceKernel",
+    "author": "Claude",
+    "description": "Builds the illumination module case (lens nose, collimator hub, pinhole cap, lamp box, switch panel) with reference parts.",
+    "version": "1.0.0",
+    "runOnStartup": false,
+    "supportedOS": "windows|mac"
+}

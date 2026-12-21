@@ -1,0 +1,54 @@
+RIG v3 audit 2026-12-02 (Fusion frame: X along kernel/rho, Y up, Z front-/back+, mm; spot at origin, rho shown = 1.0)
+Illuminator mount plate top Y = 108.6; X-stage 13 mm; deck underside Y = 121.6; deck top Y = 127.6
+Outer box approx X -73..103, Y -55..128 (+handle), Z -74..68
+
+print  | P1_Illum_OpticsBody | x 4.2..54.8 | y 13.2..78.3 | z -15.0..15.0 | vol 15086
+print  | P2_Illum_PinholeCap | x 18.8..35.3 | y 37.8..52.4 | z -7.0..7.0 | vol 1109
+print  | P3_Illum_LampChamber+Mount | x 28.9..79.8 | y 63.3..108.6 | z -20.0..41.0 | vol 44189
+print  | P4_Illum_SocketClamp | x 35.5..60.0 | y 68.7..93.3 | z 21.0..29.0 | vol 1745
+ref    | R_Illum_FocusLens_K9_D6_f19 | x 7.2..13.3 | y 13.7..18.2 | z -3.0..3.0 | vol 58
+ref    | R_Illum_Collimator_BHGC03-102 | x 10.6..30.5 | y 21.4..47.9 | z -8.7..8.7 | vol 2525
+ref    | R_Illum_PinholeDisc_0.2 | x 24.3..31.2 | y 44.3..48.4 | z -4.0..4.0 | vol 3
+ref    | R_Illum_Condenser_D12.5_F10 | x 32.9..44.6 | y 61.6..69.2 | z -6.2..6.2 | vol 299
+ref    | R_Illum_Bulb_G4_10W_sideways | x 43.7..51.7 | y 77.0..85.0 | z -8.0..24.0 | vol 1170
+ref    | R_Illum_G4_Socket | x 42.2..53.2 | y 75.5..86.5 | z 16.0..31.0 | vol 1415
+ref    | R_Illum_Fan_25x25x10 | x 19.3..40.5 | y 76.8..103.4 | z -2.0..23.0 | vol 6250
+ref    | R_Illum_Beam | x 1.0..12.0 | y 0.3..16.4 | z -2.7..2.7 | vol 142
+ref    | R_XStage_40x40_(XLBS40 placeholder) | x 34.8..74.8 | y 108.6..121.6 | z -9.5..30.5 | vol 20800
+ref    | R_XStage_Micrometer | x 74.8..126.8 | y 107.1..123.1 | z 2.5..18.5 | vol 5931
+print  | P5_Collector_Head | x -21.2..4.3 | y 16.5..60.5 | z -11.0..11.0 | vol 5660
+ref    | R_Coll_FocusLens_K9_D6_f19 | x -6.3..-0.1 | y 16.7..19.6 | z -3.0..3.0 | vol 58
+ref    | R_Coll_Collimator_BHGC03-102 | x -16.7..-0.7 | y 38.1..65.1 | z -8.7..8.7 | vol 2525
+ref    | R_Coll_SMA905_plug+boot | x -18.9..-5.6 | y 56.3..93.5 | z -4.5..4.5 | vol 1014
+ref    | R_Coll_Fibre_600um_to_ASD | x -31.0..-14.9 | y 92.8..167.9 | z -1.5..1.5 | vol 535
+ref    | R_Coll_ViewCone | x -5.7..0.1 | y 0.5..17.6 | z -2.7..2.7 | vol 139
+print  | P6_Collector_Hanger (bond/screw to P5) | x -22.4..5.6 | y 43.8..121.6 | z 5.0..25.0 | vol 12473
+ref    | R_Kernel_7x2.4 (top at Y=0) | x -3.5..3.5 | y -2.4..0.0 | z -1.2..1.2 | vol 28
+print  | P7_KernelSeat_Insert (V-groove + end stop) | x -10.0..10.0 | y -12.0..-0.6 | z -10.0..10.0 | vol 3845
+print  | P8_Kinematic_Base (3 balls + magnets) | x -15.0..15.0 | y -16.0..-12.0 | z -15.0..15.0 | vol 3534
+ref    | R_Z_Stage_40x40 (kernel height) | x -20.0..20.0 | y -30.0..-16.0 | z -20.0..20.0 | vol 22400
+ref    | R_WhiteRef_Insert (PTFE, parked) | x -10.0..10.0 | y -30.0..-18.0 | z -58.0..-38.0 | vol 4800
+print  | P9_Drawer (tray + light-sealed front) | x -50.0..50.0 | y -46.0..-6.0 | z -74.0..40.0 | vol 63036
+ref    | R_Drawer_Knob | x -6.0..6.0 | y -32.0..-20.0 | z -86.0..-74.0 | vol 1357
+print  | P10_Drawer_Rail | x -41.0..-35.0 | y -46.0..-28.0 | z -64.0..62.0 | vol 13608
+print  | P10_Drawer_Rail (1) | x 35.0..41.0 | y -46.0..-28.0 | z -64.0..62.0 | vol 13608
+frame  | S_Post_2020 | x -70.0..-50.0 | y -46.0..121.6 | z -65.0..-45.0 | vol 67039
+frame  | S_Post_2020 (1) | x 80.0..100.0 | y -46.0..121.6 | z -65.0..-45.0 | vol 67039
+frame  | S_Post_2020 (2) | x -70.0..-50.0 | y -46.0..121.6 | z 45.0..65.0 | vol 67039
+frame  | S_Post_2020 (3) | x 80.0..100.0 | y -46.0..121.6 | z 45.0..65.0 | vol 67039
+panel  | S_Panel_Floor | x -73.0..103.0 | y -49.0..-46.0 | z -68.0..68.0 | vol 71808
+panel  | S_Panel_Left | x -73.0..-70.0 | y -46.0..121.6 | z -68.0..68.0 | vol 68380
+panel  | S_Panel_Right (micrometer port) | x 100.0..103.0 | y -46.0..121.6 | z -68.0..68.0 | vol 68041
+panel  | S_Panel_Back (DC jack+switch, USB-C) | x -70.0..100.0 | y -46.0..121.6 | z 65.0..68.0 | vol 83604
+panel  | S_Panel_Front (drawer opening) | x -70.0..100.0 | y -46.0..121.6 | z -68.0..-65.0 | vol 76295
+deck   | S_OpticsDeck_6mm_Al (lift-off unit) | x -73.0..103.0 | y 121.6..127.6 | z -68.0..68.0 | vol 140269
+print  | P11_Vent_LightTrap_Cap | x 15.0..73.0 | y 127.6..139.6 | z 36.0..62.0 | vol 6000
+ref    | R_Fibre_Grommet (foam split) | x -28.4..-16.4 | y 127.6..137.6 | z -6.0..6.0 | vol 746
+print  | P12_Carry_Handle | x -45.0..-37.0 | y 127.6..162.6 | z -45.0..45.0 | vol 9216
+ref    | R_Rubber_Foot | x -66.0..-54.0 | y -55.0..-49.0 | z -61.0..-49.0 | vol 679
+ref    | R_Rubber_Foot (1) | x 84.0..96.0 | y -55.0..-49.0 | z -61.0..-49.0 | vol 679
+ref    | R_Rubber_Foot (2) | x -66.0..-54.0 | y -55.0..-49.0 | z 49.0..61.0 | vol 679
+ref    | R_Rubber_Foot (3) | x 84.0..96.0 | y -55.0..-49.0 | z 49.0..61.0 | vol 679
+
+INTERFERENCE (pairs with intersection volume > 0.5 mm3):
+  8.5 mm3 : R_Coll_Collimator_BHGC03-102  <->  R_Coll_SMA905_plug+boot

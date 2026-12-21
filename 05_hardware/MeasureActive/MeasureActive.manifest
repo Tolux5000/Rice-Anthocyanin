@@ -1,0 +1,10 @@
+{
+    "autodeskProduct": "Fusion360",
+    "type": "script",
+    "id": "MeasureActive",
+    "author": "Claude",
+    "description": "Read-only measurement report of the active design.",
+    "version": "4.3.0",
+    "runOnStartup": false,
+    "supportedOS": "windows|mac"
+}

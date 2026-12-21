@@ -1,0 +1,10 @@
+{
+    "autodeskProduct": "Fusion360",
+    "type": "script",
+    "id": "RigClean_RiceKernel",
+    "author": "Kimi Work",
+    "description": "Hides construction planes in the rig document.",
+    "version": "1.0.0",
+    "runOnStartup": false,
+    "supportedOS": "windows|mac"
+}

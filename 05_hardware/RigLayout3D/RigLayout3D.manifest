@@ -1,0 +1,10 @@
+{
+    "autodeskProduct": "Fusion360",
+    "type": "script",
+    "id": "RigLayout3D_RiceKernel",
+    "author": "Kimi Work",
+    "description": "Builds simplified fixed-collector rice-kernel spectroscopy rig layout (3D bodies).",
+    "version": "1.0.0",
+    "runOnStartup": false,
+    "supportedOS": "windows|mac"
+}

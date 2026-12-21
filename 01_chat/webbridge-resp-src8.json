@@ -1,0 +1,1 @@
+{"ok":false,"error":{"code":"extension_error","message":"evaluate: SyntaxError: Failed to execute 'querySelectorAll' on 'Document': 'a[href*=item.taobao.com],a[href*=detail.tmall.com]' is not a valid selector.\n    at <anonymous>:1:65\n    at <anonymous>:1:392"}}

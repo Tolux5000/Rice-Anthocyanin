@@ -1,0 +1,10 @@
+{
+    "autodeskProduct": "Fusion360",
+    "type": "script",
+    "id": "RigBuildV2_RiceKernel",
+    "author": "Kimi Work",
+    "description": "Builds the complete simplified rig v2 into a new document (axis-corrected).",
+    "version": "2.0.0",
+    "runOnStartup": false,
+    "supportedOS": "windows|mac"
+}

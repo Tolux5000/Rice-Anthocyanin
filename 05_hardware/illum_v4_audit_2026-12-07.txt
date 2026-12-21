@@ -1,0 +1,37 @@
+Illuminator v4 bench audit 2026-12-07 (local: axis X, spot X=0; ASSEMBLED Y=0, SECTION Y-80, EXPLODED Y+90)
+Stations: nose tip 17.0, lens flat 17.5, hub 25.5-47.5, collimator 27.5-53.5 (collar screw 43.5), pinhole 53.5, condenser centre 74.5, filament 93.5, chamber 81.7-107.5
+
+P1_OpticsBody (nose+collimator hub+condenser tube) | x 17.0..81.7 | y -15.0..15.0 | z -15.0..15.0 | vol 15027 mm3
+P2_PinholeCap (holds D8 disc on SMA end) | x 47.7..56.5 | y -7.0..7.0 | z -7.0..7.0 | vol 1109 mm3
+P3_LampChamber (open end, vents + light traps) | x 76.5..107.5 | y -15.0..20.0 | z -18.0..36.0 | vol 17177 mm3
+P4_EndPlate (carries socket clamp, removable) | x 81.7..107.5 | y -15.0..15.0 | z 36.0..39.0 | vol 1892 mm3
+P5_SocketClamp (3-axis adjust) | x 85.0..102.0 | y -7.5..7.5 | z 21.0..29.0 | vol 1178 mm3
+P7_BenchStand (cradles + air gap under inlet vents) | x 20.0..110.0 | y -24.0..-6.0 | z -20.0..20.0 | vol 21480 mm3
+R_Lens K9 D6 f19 | x 17.5..19.8 | y -3.0..3.0 | z -3.0..3.0 | vol 58 mm3
+R_Collimator BHGC03-102 (dims estimated) | x 27.5..53.5 | y -7.5..7.5 | z -8.7..8.7 | vol 2600 mm3
+R_PinholeDisc D8 0.2 | x 53.5..53.6 | y -4.0..4.0 | z -4.0..4.0 | vol 3 mm3
+R_Condenser D12.5 H3.6 F10 (flat side to bulb) | x 72.9..76.3 | y -6.2..6.2 | z -6.2..6.2 | vol 299 mm3
+R_Bulb G4 12V10W (sideways) | x 89.5..97.5 | y -4.0..4.0 | z -8.0..24.0 | vol 1170 mm3
+R_Socket G4 ceramic (D11 assumed) | x 88.0..99.0 | y -5.5..5.5 | z 16.0..31.0 | vol 1415 mm3
+R_Screw M3x8 flange->chamber | x 75.7..86.7 | y 9.3..14.8 | z 9.3..14.8 | vol 107 mm3
+R_Screw M3x8 flange->chamber (1) | x 75.7..86.7 | y 9.3..14.8 | z -14.8..-9.3 | vol 107 mm3
+R_Screw M3x8 flange->chamber (2) | x 75.7..86.7 | y -14.8..-9.3 | z 9.3..14.8 | vol 107 mm3
+R_Screw M3x8 flange->chamber (3) | x 75.7..86.7 | y -14.8..-9.3 | z -14.8..-9.3 | vol 107 mm3
+R_Screw M3x8 endplate->column | x 82.9..88.5 | y 8.2..13.8 | z 31.0..42.0 | vol 107 mm3
+R_Screw M3x8 endplate->column (1) | x 82.9..88.5 | y -13.8..-8.2 | z 31.0..42.0 | vol 107 mm3
+R_Screw M3x8 endplate->column (2) | x 98.8..104.2 | y 8.2..13.8 | z 31.0..42.0 | vol 107 mm3
+R_Screw M3x8 endplate->column (3) | x 98.8..104.2 | y -13.8..-8.2 | z 31.0..42.0 | vol 107 mm3
+R_Screw M3x14 endplate->clamp (+spring) | x 84.7..90.2 | y 2.2..7.8 | z 25.0..42.0 | vol 135 mm3
+R_Screw M3x14 endplate->clamp (+spring) (1) | x 96.8..102.3 | y -7.8..-2.2 | z 25.0..42.0 | vol 135 mm3
+R_Beam to spot | x 0.3..17.4 | y -2.7..2.7 | z -2.7..2.7 | vol 141 mm3
+R_Card / kernel plane at spot (X=0) | x -4.0..4.0 | y -1.5..0.0 | z -2.0..2.0 | vol 48 mm3
+
+INTERFERENCE in the assembled copy (> 0.5 mm3):
+  1.4 mm3 : R_Beam to spot <-> R_Card / kernel plane at spot (X=0)
+colour: Traceback (most recent call last):
+  File "C:/Users/Tolux/Desktop/Rice_Kernel_Spectroscopy_Project/05_hardware/IllumV4Bench/IllumV4Bench.py", line 375, in run
+    glass = lib.appearances.itemByName('Glass - Clear')
+  File "C:\Users/Tolux/AppData/Local/Autodesk/webdeploy/production/39e8a3d5e919c70b05ef3ebfe9c6bfc8d9ee001e/Api/Python/packages\adsk\core.py", line 5805, in itemByName
+    return _core.Appearances_itemByName(self, name)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+RuntimeError: 3 : invalid name

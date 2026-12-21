@@ -1,0 +1,284 @@
+pageType: content
+background:
+  type: solid
+  color: "$paper"
+elements:
+  # ---------- header ----------
+  - elementId: kicker
+    elementType: text
+    bounds: [64, 34, 700, 18]
+    content:
+      fontSize: 11
+      color: "$primary"
+      letterSpacing: 2.5
+      bold: true
+      wrap: false
+      text: PHD RESEARCH, EXPLAINED SIMPLY
+  - elementId: title
+    elementType: text
+    bounds: [64, 54, 1100, 46]
+    content:
+      style: "$title"
+      wrap: false
+      text: How to read the purple inside a grain of rice — using only light
+  - elementId: title-rule
+    elementType: shape
+    bounds: [64, 110, 72, 4]
+    shapeName: rect
+    fill: {type: solid, color: "$primary"}
+  - elementId: takeaway
+    elementType: text
+    bounds: [64, 124, 1152, 44]
+    content:
+      style: "$body"
+      fontSize: 14
+      text: |
+        <p>Black rice hides a healthy purple pigment in its skin. Instead of grinding grains up to measure it, we shine a tiny dot of light on a single grain, catch what comes back out at different distances, and let the light tell us how much pigment is inside.</p>
+
+  # ---------- step flow ----------
+  - elementId: steps-rule
+    elementType: line
+    bounds: [64, 184, 1152, 2]
+    viewBox: [1152, 2]
+    points: "0,1 1152,1"
+    border: {style: solid, width: 1, color: "$faintline"}
+
+  - elementId: s1-num
+    elementType: shape
+    bounds: [64, 202, 30, 30]
+    shapeName: ellipse
+    fill: {type: solid, color: "$primary"}
+  - elementId: s1-numtext
+    elementType: text
+    bounds: [64, 202, 30, 30]
+    content: {fontSize: 15, bold: true, color: "#FFFFFF", align: [center, middle], wrap: false, text: "1"}
+  - elementId: s1-title
+    elementType: text
+    bounds: [102, 204, 174, 24]
+    content: {fontSize: 14.5, bold: true, color: "$ink", wrap: false, text: Build the rig}
+  - elementId: s1-body
+    elementType: text
+    bounds: [102, 230, 174, 52]
+    content:
+      style: "$caption"
+      text: Two tiny telescopes in a dark box — one shines a light dot, one collects the glow.
+  - elementId: s1-icon
+    elementType: icon
+    bounds: [246, 204, 22, 22]
+    iconName: "fas:toolbox"
+    fill: {type: solid, color: "$accent"}
+
+  - elementId: s2-num
+    elementType: shape
+    bounds: [299, 202, 30, 30]
+    shapeName: ellipse
+    fill: {type: solid, color: "$primary"}
+  - elementId: s2-numtext
+    elementType: text
+    bounds: [299, 202, 30, 30]
+    content: {fontSize: 15, bold: true, color: "#FFFFFF", align: [center, middle], wrap: false, text: "2"}
+  - elementId: s2-title
+    elementType: text
+    bounds: [337, 204, 174, 24]
+    content: {fontSize: 14.5, bold: true, color: "$ink", wrap: false, text: Computer rehearsal}
+  - elementId: s2-body
+    elementType: text
+    bounds: [337, 230, 174, 52]
+    content:
+      style: "$caption"
+      text: Millions of pretend light particles bounce through a virtual rice grain.
+  - elementId: s2-icon
+    elementType: icon
+    bounds: [481, 204, 22, 22]
+    iconName: "fas:computer"
+    fill: {type: solid, color: "$accent"}
+
+  - elementId: s3-num
+    elementType: shape
+    bounds: [534, 202, 30, 30]
+    shapeName: ellipse
+    fill: {type: solid, color: "$primary"}
+  - elementId: s3-numtext
+    elementType: text
+    bounds: [534, 202, 30, 30]
+    content: {fontSize: 15, bold: true, color: "#FFFFFF", align: [center, middle], wrap: false, text: "3"}
+  - elementId: s3-title
+    elementType: text
+    bounds: [572, 204, 174, 24]
+    content: {fontSize: 14.5, bold: true, color: "$ink", wrap: false, text: Test the machine}
+  - elementId: s3-body
+    elementType: text
+    bounds: [572, 230, 174, 52]
+    content:
+      style: "$caption"
+      text: Measure the light dot, the glare and the noise before trusting anything.
+  - elementId: s3-icon
+    elementType: icon
+    bounds: [716, 204, 22, 22]
+    iconName: "fas:gauge-high"
+    fill: {type: solid, color: "$accent"}
+
+  - elementId: s4-num
+    elementType: shape
+    bounds: [769, 202, 30, 30]
+    shapeName: ellipse
+    fill: {type: solid, color: "$primary"}
+  - elementId: s4-numtext
+    elementType: text
+    bounds: [769, 202, 30, 30]
+    content: {fontSize: 15, bold: true, color: "#FFFFFF", align: [center, middle], wrap: false, text: "4"}
+  - elementId: s4-title
+    elementType: text
+    bounds: [807, 204, 174, 24]
+    content: {fontSize: 14.5, bold: true, color: "$ink", wrap: false, text: Measure real rice}
+  - elementId: s4-body
+    elementType: text
+    bounds: [807, 230, 174, 52]
+    content:
+      style: "$caption"
+      text: Grains from white to deep black, collector sliding 0.25–2 mm from the dot.
+  - elementId: s4-icon
+    elementType: icon
+    bounds: [951, 204, 22, 22]
+    iconName: "fas:seedling"
+    fill: {type: solid, color: "$accent"}
+
+  - elementId: s5-num
+    elementType: shape
+    bounds: [1004, 202, 30, 30]
+    shapeName: ellipse
+    fill: {type: solid, color: "$accent"}
+  - elementId: s5-numtext
+    elementType: text
+    bounds: [1004, 202, 30, 30]
+    content: {fontSize: 15, bold: true, color: "#FFFFFF", align: [center, middle], wrap: false, text: "5"}
+  - elementId: s5-title
+    elementType: text
+    bounds: [1042, 204, 174, 24]
+    content: {fontSize: 14.5, bold: true, color: "$ink", wrap: false, text: Prove it}
+  - elementId: s5-body
+    elementType: text
+    bounds: [1042, 230, 174, 52]
+    content:
+      style: "$caption"
+      text: Chemistry labs grind the same rice — our light answers must match theirs.
+  - elementId: s5-icon
+    elementType: icon
+    bounds: [1186, 204, 22, 22]
+    iconName: "fas:flask-vial"
+    fill: {type: solid, color: "$accent"}
+
+  # ---------- left column: why + surprise ----------
+  - elementId: why-h
+    elementType: text
+    bounds: [64, 308, 440, 26]
+    content: {style: "$h", wrap: false, text: Why it matters}
+  - elementId: why-body
+    elementType: text
+    bounds: [64, 340, 448, 190]
+    content:
+      style: "$body"
+      text: |
+        <p><strong>The pigment is good for you.</strong> Anthocyanin — the same compound that colours blueberries — sits in the thin outer layers of black rice. Breeders and food makers want to know how much each grain holds.</p>
+        <p style="margin-top:8px"><strong>Today's test destroys the grain.</strong> It has to be ground up and dissolved first — slow, wasteful, and impossible for seeds meant for planting.</p>
+        <p style="margin-top:8px"><strong>And nobody has mapped light inside rice.</strong> How light travels through a grain's layers has never been measured — our rig will produce those numbers for the first time.</p>
+
+  - elementId: surprise-h
+    elementType: text
+    bounds: [64, 548, 440, 26]
+    content: {style: "$h", wrap: false, text: The surprise from the computer}
+  - elementId: surprise-body
+    elementType: text
+    bounds: [64, 580, 448, 96]
+    content:
+      style: "$body"
+      text: |
+        <p>At the strongest purple colour (530 nm), a really dark grain swallows nearly every light particle — like a flashlight in a black room. So we listen at the <strong>paler edges of the colour band</strong> (450–500 and 560–660 nm), where the signal stays readable.</p>
+
+  # ---------- right column: evidence images ----------
+  - elementId: ev-h
+    elementType: text
+    bounds: [584, 308, 632, 26]
+    content: {style: "$h", wrap: false, text: What the machine looks like — and what it taught us}
+  - elementId: img1-frame
+    elementType: shape
+    bounds: [584, 344, 320, 194]
+    shapeName: rect
+    fill: {type: solid, color: "$panel"}
+    border: {style: solid, width: 1, color: "$faintline"}
+  - elementId: img1
+    elementType: image
+    bounds: [590, 350, 308, 182]
+    src: media/rig_layout.png
+    fit: {mode: contain}
+  - elementId: img1-cap
+    elementType: text
+    bounds: [584, 546, 320, 44]
+    content:
+      style: "$caption"
+      text: |
+        <p><strong>The rig design.</strong> Light arrives at 30°, the collector watches at 10°, and a slider sets the distance between them.</p>
+  - elementId: img2-frame
+    elementType: shape
+    bounds: [920, 344, 258, 194]
+    shapeName: rect
+    fill: {type: solid, color: "$panel"}
+    border: {style: solid, width: 1, color: "$faintline"}
+  - elementId: img2
+    elementType: image
+    bounds: [926, 350, 246, 182]
+    src: media/simulation.png
+    fit: {mode: contain}
+  - elementId: img2-cap
+    elementType: text
+    bounds: [920, 546, 258, 44]
+    content:
+      style: "$caption"
+      text: |
+        <p><strong>The computer rehearsal.</strong> As pigment rises, the purple-band signal collapses; the band edges keep working.</p>
+
+  # ---------- factoid strip ----------
+  - elementId: facts-rule
+    elementType: line
+    bounds: [584, 606, 632, 2]
+    viewBox: [632, 2]
+    points: "0,1 632,1"
+    border: {style: solid, width: 1, color: "$faintline"}
+  - elementId: fact1-num
+    elementType: text
+    bounds: [584, 618, 190, 24]
+    content: {fontSize: 17, bold: true, color: "$accent", wrap: false, text: 0.4 mm}
+  - elementId: fact1-cap
+    elementType: text
+    bounds: [584, 644, 190, 30]
+    content: {style: "$caption", text: Size of the light dot — thinner than a grain of sand}
+  - elementId: fact2-num
+    elementType: text
+    bounds: [806, 618, 190, 24]
+    content: {fontSize: 17, bold: true, color: "$accent", wrap: false, text: 0.25–2.0 mm}
+  - elementId: fact2-cap
+    elementType: text
+    bounds: [806, 644, 190, 30]
+    content:
+      style: "$caption"
+      text: Distances the collector listens at, along the grain
+  - elementId: fact3-num
+    elementType: text
+    bounds: [1028, 618, 190, 24]
+    content: {fontSize: 17, bold: true, color: "$accent", wrap: false, text: 450–1700 nm}
+  - elementId: fact3-cap
+    elementType: text
+    bounds: [1028, 644, 190, 30]
+    content:
+      style: "$caption"
+      text: Colours measured, from violet into the infrared
+
+  # ---------- footer ----------
+  - elementId: footer
+    elementType: text
+    bounds: [64, 690, 1152, 18]
+    content:
+      fontSize: 10
+      color: "$muted"
+      wrap: false
+      text: Rice Kernel Spectroscopy Project · one-page summary, 24 Nov 2026 · rig design and simulation results from the project files (04_calculations)

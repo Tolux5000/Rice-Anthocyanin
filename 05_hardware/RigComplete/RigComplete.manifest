@@ -1,0 +1,10 @@
+{
+    "autodeskProduct": "Fusion360",
+    "type": "script",
+    "id": "RigComplete_RiceKernel",
+    "author": "Kimi Work",
+    "description": "Builds the complete simplified rice-kernel spectroscopy rig (fixed collector, moving illuminator).",
+    "version": "1.0.0",
+    "runOnStartup": false,
+    "supportedOS": "windows|mac"
+}

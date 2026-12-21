@@ -1,0 +1,10 @@
+{
+    "autodeskProduct": "Fusion360",
+    "type": "script",
+    "id": "IllumV4Colour",
+    "author": "Claude",
+    "description": "Colour illuminator v4 parts.",
+    "version": "4.0.0",
+    "runOnStartup": false,
+    "supportedOS": "windows|mac"
+}

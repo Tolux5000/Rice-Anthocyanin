@@ -1,0 +1,10 @@
+Print set audit (illuminator v4.3, hanging version) 2026-12-08
+
+P1_OpticsHead x1 | 47.0 x 24.0 x 24.0 mm | vol 7814 mm3
+P9_CondenserTube x1 | 21.7 x 30.0 x 30.0 mm | vol 7804 mm3
+P2_PinholeCapBody x2 | 5.0 x 14.0 x 14.0 mm | vol 547 mm3
+P10_PinholeRetainer x2 | 2.5 x 14.0 x 14.0 mm | vol 250 mm3
+P3_LampChamber x1 | 31.0 x 35.0 x 54.0 mm | vol 17177 mm3
+P4_EndPlate x1 | 25.8 x 30.0 x 3.0 mm | vol 1892 mm3
+P5_SocketClamp x1 | 17.0 x 15.0 x 8.0 mm | vol 1537 mm3
+P6_Hanger x1 | 29.3 x 51.0 x 61.0 mm | vol 38553 mm3

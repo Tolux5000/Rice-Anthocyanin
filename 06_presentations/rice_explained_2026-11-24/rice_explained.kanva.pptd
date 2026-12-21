@@ -1,0 +1,32 @@
+version: v2
+title: How to Read the Purple Inside a Grain of Rice
+size: [1280, 720]
+theme:
+  colors:
+    primary: "#6C4A8C"
+    accent: "#C99435"
+    ink: "#2B2620"
+    body: "#4A443C"
+    muted: "#8A8175"
+    paper: "#FAF7F0"
+    faintline: "#E4DCCB"
+    panel: "#FFFFFF"
+  textStyles:
+    title:
+      fontSize: 32
+      bold: true
+      color: "$ink"
+    h:
+      fontSize: 19
+      bold: true
+      color: "$primary"
+    body:
+      fontSize: 13
+      color: "$body"
+      lineHeight: 1.5
+    caption:
+      fontSize: 11
+      color: "$muted"
+      lineHeight: 1.4
+pages:
+  - pages/1_explained.page

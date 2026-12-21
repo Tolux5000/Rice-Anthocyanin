@@ -1,0 +1,10 @@
+{
+    "autodeskProduct": "Fusion360",
+    "type": "script",
+    "id": "RigFix_RiceKernel",
+    "author": "Kimi Work",
+    "description": "Moves lid and z-press parts to their correct Z positions.",
+    "version": "1.0.0",
+    "runOnStartup": false,
+    "supportedOS": "windows|mac"
+}
